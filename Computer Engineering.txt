@@ -1,0 +1,13 @@
+Department of Computer Engineering - University of Jaffna
+
+The Department of Computer Engineering is part of the Faculty of Engineering at the University of Jaffna, Sri Lanka. The department provides teaching, research, and laboratory facilities in computer engineering and related areas. The official department page highlights staff, curriculum, and laboratories as key parts of the department.
+
+The department offers a computer engineering specialization within the Bachelor of Science of Engineering degree program. The specialization curriculum is listed separately for older and newer student batches, showing that the program has been updated over time.
+
+According to the faculty pages, the department supports students with several laboratory and research facilities. These include Computer Laboratory 1, Computer Laboratory 2, a Microprocessor Laboratory, a Machine Learning and Computer Vision Laboratory, a Network Engineering Laboratory, and an Open Laboratory with Sensors and Wearable Devices facilities.
+
+The department also mentions a High-Performance Computing facility hosted under the Machine Learning and Computer Vision Laboratory. This facility includes Dell PowerEdge R730 server nodes that can be used by students and staff for research purposes.
+
+The academic staff page lists Dr. (Mrs.) P. Jeyananthan as Head of the Department. The page also lists senior lecturers and lecturers involved in teaching and research activities in the department.
+
+Overall, the Department of Computer Engineering at the University of Jaffna focuses on undergraduate education, practical laboratory experience, and research development in modern computer engineering fields.
